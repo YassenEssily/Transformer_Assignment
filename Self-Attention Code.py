@@ -1,6 +1,6 @@
 import numpy as np
 
-# Example input embeddings (7 tokens, embedding size = 4)
+# input embeddings (7 tokens, embedding size = 4)
 X = np.array([
     [1, 0, 1, 0],  # What
     [0, 1, 0, 1],  # are
